@@ -1,0 +1,40 @@
+
+{
+  "name": "haxephobia",
+  "cameraZoom": 0.6,
+  "background": "",
+  "boyfriend": {
+    "x": 900,
+    "y": 600
+  },
+  "opponent": {
+    "x": -500,
+    "y": 600
+  },
+  "girlfriend": {
+    "x": 100,
+    "y": 650
+  },
+  "objects": [
+    {
+      "name": "HADEPHOBIABG",
+      "image": "HADEPHOBIABG",
+      "x": -1000,
+      "y": -200,
+      "scrollX": 0,
+      "scrollY": 0,
+      "scale": 2,
+      "antialiasing": true,
+      "shaders": [
+        {
+          "name": "FlagEffect",
+          "values": {
+            "uWaveAmplitude": 0.1,
+            "uFrequency": 5,
+            "uSpeed": 2.25
+          }
+        }
+      ]
+    }
+  ]
+}
