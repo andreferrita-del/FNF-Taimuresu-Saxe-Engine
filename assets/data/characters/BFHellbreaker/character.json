@@ -1,0 +1,176 @@
+
+{
+  "image": "BFHellbreaker",
+  "scale": 1,
+  "flipX": true,
+  "antialiasing": true,
+  "position": [0, 350],
+  "cameraPosition": [0, 0],
+  "healthicon": "scaredbf",
+  "healthbarColors": [40, 156, 169],
+  "singDuration": 4,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "BF idle dance",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -5,
+      "offsetY": 0
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "BF NOTE LEFT MISS",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 7,
+      "offsetY": 19
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "BF NOTE DOWN MISS",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -15,
+      "offsetY": -19
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "BF NOTE UP MISS",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -36,
+      "offsetY": 27
+    },
+    {
+      "name": "hey",
+      "prefix": "BF HEY",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -3,
+      "offsetY": 5
+    },
+    {
+      "name": "hurt",
+      "prefix": "BF hit",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 15,
+      "offsetY": 18
+    },
+    {
+      "name": "scared",
+      "prefix": "BF idle shaking",
+      "fps": 24,
+      "loop": true,
+      "indices": [],
+      "offsetX": -4,
+      "offsetY": 0
+    },
+    {
+      "name": "firstDeath",
+      "prefix": "BF dies",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 37,
+      "offsetY": 11
+    },
+    {
+      "name": "deathLoop",
+      "prefix": "BF Dead Loop",
+      "fps": 24,
+      "loop": true,
+      "indices": [],
+      "offsetX": 37,
+      "offsetY": 5
+    },
+    {
+      "name": "deathConfirm",
+      "prefix": "BF Dead confirm",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 37,
+      "offsetY": 69
+    },
+    {
+      "name": "dodge",
+      "prefix": "boyfriend dodge",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -10,
+      "offsetY": -16
+    },
+    {
+      "name": "attack",
+      "prefix": "boyfriend attack",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 294,
+      "offsetY": 267
+    },
+    {
+      "name": "pre-attack",
+      "prefix": "bf pre attack",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -40,
+      "offsetY": -40
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "BF NOTE LEFT instance",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 5,
+      "offsetY": -6
+    },
+    {
+      "name": "singUP",
+      "prefix": "BF NOTE UP instance",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -29,
+      "offsetY": 27
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "BF NOTE DOWN instance",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -10,
+      "offsetY": -50
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "BF NOTE RIGHT instance",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -48,
+      "offsetY": 3
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "BF NOTE RIGHT MISS instance",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -54,
+      "offsetY": 28
+    }
+  ]
+}
