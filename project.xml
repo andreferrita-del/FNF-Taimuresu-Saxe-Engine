@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <project>
     <app title="FNF' Taimuresu" file="Taimuresu"
@@ -8,6 +7,8 @@
 
     <meta title="FNF' Taimuresu"
           description="HaxeFlixel rhythm game engine" />
+
+    <icon path="icon/icon.png" />
 
     <window width="1280" height="720"
             fps="120" background="#101018"
