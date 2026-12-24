@@ -1,0 +1,56 @@
+
+{
+  "image": "Hell_Breaker",
+  "scale": 2,
+  "flipX": false,
+  "antialiasing": true,
+  "position": [-200, -410],
+  "cameraPosition": [-450, -200],
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Hade Left",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 780,
+      "offsetY": -70
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Hade Down",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 40,
+      "offsetY": -740
+    },
+    {
+      "name": "singUP",
+      "prefix": "Hade Up",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -50,
+      "offsetY": 130
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Hade Right",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": -400,
+      "offsetY": -180
+    },
+    {
+      "name": "idle",
+      "prefix": "Hade Idle",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0,
+      "offsetY": 0
+    }
+  ]
+}
