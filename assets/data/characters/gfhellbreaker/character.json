@@ -1,0 +1,111 @@
+
+{
+  "image": "GFHellbreaker",
+  "scale": 1,
+  "flipX": false,
+  "antialiasing": true,
+  "position": [0, 0],
+  "cameraPosition": [-370, 0],
+  "singDuration": 4,
+  "animations": [
+    {
+      "name": "cheer",
+      "prefix": "GF Cheer",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 3,
+      "offsetY": 0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "GF left note",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0,
+      "offsetY": -19
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "GF Down Note",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0,
+      "offsetY": -20
+    },
+    {
+      "name": "singUP",
+      "prefix": "GF Up Note",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0,
+      "offsetY": 4
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "GF Right Note",
+      "fps": 24,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0,
+      "offsetY": -20
+    },
+    {
+      "name": "sad",
+      "prefix": "gf sad",
+      "fps": 24,
+      "loop": false,
+      "indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "offsetX": -2,
+      "offsetY": -21
+    },
+    {
+      "name": "danceLeft",
+      "prefix": "GF Dancing Beat",
+      "fps": 24,
+      "loop": false,
+      "indices": [30, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+      "offsetX": 0,
+      "offsetY": -9
+    },
+    {
+      "name": "danceRight",
+      "prefix": "GF Dancing Beat",
+      "fps": 24,
+      "loop": false,
+      "indices": [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29],
+      "offsetX": 0,
+      "offsetY": -9
+    },
+    {
+      "name": "hairBlow",
+      "prefix": "GF Dancing Beat Hair blowing",
+      "fps": 24,
+      "loop": true,
+      "indices": [0, 1, 2, 3],
+      "offsetX": 45,
+      "offsetY": -8
+    },
+    {
+      "name": "hairFall",
+      "prefix": "GF Dancing Beat Hair Landing",
+      "fps": 24,
+      "loop": false,
+      "indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+      "offsetX": 0,
+      "offsetY": -9
+    },
+    {
+      "name": "scared",
+      "prefix": "GF FEAR",
+      "fps": 24,
+      "loop": true,
+      "indices": [],
+      "offsetX": -2,
+      "offsetY": -17
+    }
+  ]
+}
