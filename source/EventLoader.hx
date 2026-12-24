@@ -323,7 +323,7 @@ class EventLoader
             if (rainbowCore == null || playState == null)
                 return;
 
-            var fadeDuration:Float = (playState.curBpm > 0) ? (2 / playState.curBpm * 50) : 0.5;
+            var fadeDuration:Float = (Conductor.bpm > 0) ? (2 / Conductor.bpm * 50) : 0.5;
 
             if (fadeDuration <= 0 || !Math.isFinite(fadeDuration))
                 fadeDuration = 0.1;
