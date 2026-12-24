@@ -344,9 +344,9 @@ class TitleState extends FlxState
 
         FlxG.camera.flash(FlxColor.WHITE, 0.4);
 
-        new FlxTimer().start(0.65, function(timer:FlxTimer)
+        new FlxTimer().start(1.3, function(timer:FlxTimer)
         {
-            FlxG.switchState(new MainMenuState());
-        });
+    FlxG.switchState(new PlayState("taimuresu"));
+});
     }
 }
